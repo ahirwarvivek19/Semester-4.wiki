@@ -1,334 +1,269 @@
-# Semester-4(Semester 4 Roadmap)
- This Repository contains all the assignments solution given in semster four
+# Semester 4
 
+This repository contains solutions to all the assignments given in semester 4
 
-# Semester - 4 ([Syllabus](https://drive.google.com/file/d/1zw_1S41Zr4_u9fepeGB7iIYfOm5k-mnQ/view?usp=sharing)) ([Material](https://drive.google.com/drive/folders/1jeX_TuXOuqV6V2KCP3965GYYGcecGbFP?usp=sharing))
+# Roadmap
 
-- The material of each subject is in the link attached to the name of the subject, the material included books and notes...
+[[Syllabus](https://drive.google.com/file/d/1zw_1S41Zr4_u9fepeGB7iIYfOm5k-mnQ/view?usp=sharing)] | [[Material](https://drive.google.com/drive/folders/1jeX_TuXOuqV6V2KCP3965GYYGcecGbFP?usp=sharing)]
 
-## [**PQT**](https://drive.google.com/drive/folders/1_aIXpvdZ--Mv3M8YG8X1294FgFTNYzWw?usp=sharing) **:**
+## Probability and Queueing Theory
 
-[Recorded Lectures](https://www.youtube.com/playlist?list=PLZtXYEBR7y6EZPC4BOZcOrXObPaUjf5kK)
+[[Recorded Lectures](https://www.youtube.com/playlist?list=PLZtXYEBR7y6EZPC4BOZcOrXObPaUjf5kK)] | [[Drive](https://drive.google.com/drive/folders/1_aIXpvdZ--Mv3M8YG8X1294FgFTNYzWw?usp=sharing)]
 
-[Book](https://drive.google.com/drive/folders/1T_T-TGKfaPa5c8AYXSZLicPuuV47caEh?usp=sharing)[Class Notes](https://drive.google.com/drive/folders/1myGB-GFW9KKAdxVJkFXz6teAZ4coOgLZ?usp=sharing)
+Mainly from Sandeep sir&rsquo;s class notes  
 
-Mainly from Sandeep sir Class and notes
+Gajendra Purohit: <https://youtube.com/playlist?list=PLU6SqdYcYsfLRq3tu-g_hvkHDcorrtcBK>
 
-Need to be explored more
+[Notes & Previous Year Papers](https://drive.google.com/drive/folders/1m8X0qjhAM-oBT8H9vCLrW4skosoN25bM?usp=sharing)
 
-Notes &amp; Previous Year Papers
-
-[https://drive.google.com/drive/folders/1m8X0qjhAM-oBT8H9vCLrW4skosoN25bM?usp=sharing](https://drive.google.com/drive/folders/1m8X0qjhAM-oBT8H9vCLrW4skosoN25bM?usp=sharing)
-
-[https://youtube.com/playlist?list=PLU6SqdYcYsfLRq3tu-g\_hvkHDcorrtcBK](https://youtube.com/playlist?list=PLU6SqdYcYsfLRq3tu-g_hvkHDcorrtcBK)
-
-_Important link_
-
-[_https://youtu.be/FWe5uk5NA5I_](https://youtu.be/FWe5uk5NA5I)
-
-[_https://www.youtube.com/playlist?list=PL\_hiZmDUXdGtpxUTRTw10v2yUQfpf-85N_](https://www.youtube.com/playlist?list=PL_hiZmDUXdGtpxUTRTw10v2yUQfpf-85N)
-
-[_https://youtu.be/gfqJjUfqyPQ_](https://youtu.be/gfqJjUfqyPQ)
-
-[_https://youtu.be/IiV6blF1crE_](https://youtu.be/IiV6blF1crE)
-
-[_https://www.youtube.com/watch?v=kfV\_Om8Wl0Q_](https://www.youtube.com/watch?v=kfV_Om8Wl0Q)
-
-[_https://youtu.be/xGkpXk-AnWU_](https://youtu.be/xGkpXk-AnWU)
-
-[_https://youtu.be/KkIpMTdf62k_](https://youtu.be/KkIpMTdf62k)
-
-[_https://youtu.be/xGkpXk-AnWU_](https://youtu.be/xGkpXk-AnWU)
-
-[_https://youtu.be/IiV6blF1crE_](https://youtu.be/IiV6blF1crE)
-
-[_https://youtu.be/Z7o6ixxyhys_](https://youtu.be/Z7o6ixxyhys)
-
-[**CA**](https://drive.google.com/drive/folders/1Qb3fLUVSJ4lwVGcCyg3zEwG8Wer7eiVJ?usp=sharing) **:**
-
-[Recorded Lectures](https://youtube.com/playlist?list=PLZtXYEBR7y6EBL3FwBErUNuDCGr2p6exe)
-
-Book:[Morris Mano](https://drive.google.com/file/d/1bmK_KbhP7uP120tjV4s-AcjMG_VVDdqX/view?usp=sharing)
-
-Gate Smasher:
-
-[https://www.youtube.com/playlist?list=PLxCzCOWd7aiHMonh3G6QNKq53C6oNXGrX](https://www.youtube.com/playlist?list=PLxCzCOWd7aiHMonh3G6QNKq53C6oNXGrX)
-
-RBR
-
-[https://drive.google.com/drive/folders/1s5qeOBLmfTOWp8b-wLKkHKIm6WBB7Oma](https://drive.google.com/drive/folders/1s5qeOBLmfTOWp8b-wLKkHKIm6WBB7Oma)
-
-[https://youtube.com/playlist?list=PL4yL5rqgtVtrj39MYMzq\_LgER4Ijow8ld](https://youtube.com/playlist?list=PL4yL5rqgtVtrj39MYMzq_LgER4Ijow8ld)
-
-Notes &amp; Previous year papers
-
-[https://drive.google.com/drive/folders/1gfyMi8AXhwAMZ961N1ol7LkVrMmDTGfI?usp=sharing](https://drive.google.com/drive/folders/1gfyMi8AXhwAMZ961N1ol7LkVrMmDTGfI?usp=sharing)
+- Permutations, combinations, counting, summation 
+- Generating function, Recurrence relations, asymptotic 
+- Sample space and events
+- Probability- The axioms of probability- Some Elementary theorems 
+- Conditional probability 
+- Baye’s theorem
+- Random variable- Discrete and continuous
+- Distribution- Distribution function, 
+- Distribution 
+- Binomial and poison distribution 
+- Normal distribution- related properties.
+- Queuing theory- Classification, stationary process, markov process, Binomial process,
+- Poisson process, Birth and death process, Markov chain.
 
 _Important links_
 
-[_https://www.geeksforgeeks.org/pipelining-and-addressing-modes/_](https://www.geeksforgeeks.org/pipelining-and-addressing-modes/)
+- <https://youtu.be/FWe5uk5NA5I>
+- <https://www.youtube.com/playlist?list=PL_hiZmDUXdGtpxUTRTw10v2yUQfpf-85N>
+- <https://youtu.be/gfqJjUfqyPQ>
+- <https://youtu.be/IiV6blF1crE>
+- <https://www.youtube.com/watch?v=kfV_Om8Wl0Q>
+- <https://youtu.be/xGkpXk-AnWU>
+- <https://youtu.be/KkIpMTdf62k>
+- <https://youtu.be/xGkpXk-AnWU>
+- <https://youtu.be/IiV6blF1crE>
+- <https://youtu.be/Z7o6ixxyhys>
 
-[_https://www.geeksforgeeks.org/cache-and-main-memory/_](https://www.geeksforgeeks.org/cache-and-main-memory/)
+## Computer Architecture
 
-[_https://www.geeksforgeeks.org/gate-corner-2-gq/_](https://www.geeksforgeeks.org/gate-corner-2-gq/)
+[[Recorded Lectures](https://youtube.com/playlist?list=PLZtXYEBR7y6EBL3FwBErUNuDCGr2p6exe)] | [[Drive](https://drive.google.com/drive/folders/1Qb3fLUVSJ4lwVGcCyg3zEwG8Wer7eiVJ?usp=sharing)]
 
-[**DBMS**](https://drive.google.com/drive/folders/1DvHOZk6w5G2NAENf0xSOBmCKGlCNu2nj?usp=sharing) **:**
+**Memory**
+- Memory Hierarchy
+- Memory level organisation and numerical on it
+- Memory mapping and implementation with minimum logic gates
+- Main Memory, Auxiliary Memory, Associative Memory
+- Cache and its types of mapping
 
-[**NPTEL**](https://www.youtube.com/playlist?list=PLIwC9bZ0rmjSkm1VRJROX4vP2YMIf4Ebh)
+**Central processor organizations:**
+- basic building blocks, 
+- bus organized computer
+- memory, address structure, register transfer languages, 
+- Instruction formulae 
+- expanding op-codes and addressing modes
 
-[Recorded Lectures](https://www.youtube.com/watch?v=YR6FJcbnwQY&amp;list=PLZtXYEBR7y6GnlMG1zwWvj-oQTJ22kGb8)
+**Arithmetic processor design:**
+- addition and subtraction algorithm, 
+- multiplication algorithm, division algorithm,
+- processor configuration, 
+- floating point arithmetic.
 
-Books are good for studying:1) [Navathe](https://drive.google.com/file/d/1QwcKsYIRp8gnqiwnSfd49C_UEzYbrCSc/view?usp=sharing), 2)[Sudarshan](https://drive.google.com/file/d/1bCRCf01hMJMU6HagMPJBjxPgmftfSYse/view?usp=sharing)
+**Control Unit**
+- Hardwired control & Microprogrammed control organization
 
-Gate Smasher: as suggested by seniors.. [https://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y](https://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y)
+**Input-Output organization:**
+- Asynchronous Data Transfer, Asynchronous Communication Interface, 
+- Modes of Transfer:
+- Programmed IO
+- Interrupt-Driven IO
+- Direct Memory Access (DMA). 
 
-RBR:
+**Pipeline**
+- RISC Pipeline
+- Stages
+- Dependencies
+- Hazards
 
-[https://drive.google.com/drive/folders/1eaCaGHe8tva2PJjblzkJMjodZ0DcRHir](https://drive.google.com/drive/folders/1eaCaGHe8tva2PJjblzkJMjodZ0DcRHir)
 
-Notes &amp; Assignment:
+Gate Smasher: <https://www.youtube.com/playlist?list=PLxCzCOWd7aiHMonh3G6QNKq53C6oNXGrX>  
+Vinay Mishra: <https://youtube.com/playlist?list=PL4yL5rqgtVtrj39MYMzq_LgER4Ijow8ld>
 
-[https://drive.google.com/drive/folders/14\_CR7XpqUHWXt7-6WEC-MENBs9KOKp2z?usp=sharing](https://drive.google.com/drive/folders/14_CR7XpqUHWXt7-6WEC-MENBs9KOKp2z?usp=sharing)
+[Notes & Previous Year Papers](https://drive.google.com/drive/folders/1gfyMi8AXhwAMZ961N1ol7LkVrMmDTGfI?usp=sharing)
 
-_Knowlege Gate:_
+_Important links_
 
-[_https://www.youtube.com/playlist?list=PLmXKhU9FNesR1rSES7oLdJaNFgmuj0SYV_](https://www.youtube.com/playlist?list=PLmXKhU9FNesR1rSES7oLdJaNFgmuj0SYV)
+- <https://www.geeksforgeeks.org/pipelining-and-addressing-modes/>
+- <https://www.geeksforgeeks.org/cache-and-main-memory/>
+- <https://www.geeksforgeeks.org/gate-corner-2-gq/>
 
-[**TOC**](https://drive.google.com/drive/folders/1nmffCfJr1cQ3gCcfc7jLskoCanNBMbt7?usp=sharing) **:**
+## Theory of Computation
 
-[Recorded Lectures](https://www.youtube.com/playlist?list=PLZtXYEBR7y6EPxFrOxpshYJ9DE8DvpNYA)
+[[Recorded Lectures](https://www.youtube.com/playlist?list=PLZtXYEBR7y6EPxFrOxpshYJ9DE8DvpNYA)] | [[Drive](https://drive.google.com/drive/folders/1nmffCfJr1cQ3gCcfc7jLskoCanNBMbt7?usp=sharing)]
 
-RBR:
+- Finite State Systems
+- Regular Expressions
+- Output machines
+- Regular sets
+- Context-Free Grammar (CFG
+- Simplification of CFG
+- Normalization of CFG
+- Push Down Automata
+- CFL, CSL and LBA
+- Turing Machine 
+- Recursive and RE sets 
+- Undecidability 
+- Chomsky Hierarchy
 
-[https://www.youtube.com/playlist?list=PLEbnTDJUr\_IdM\_\_\_FmDFBJBz0zCsOFxfK](https://www.youtube.com/playlist?list=PLEbnTDJUr_IdM___FmDFBJBz0zCsOFxfK)
+**Detailed topics**
 
-Knowledge Gate:
+- NFA
+- DFA
+- NFA with Epsilon transition
+- NFA to DFA
+- Minimization of DFA
 
-[_https://www.youtube.com/playlist?list=PLmXKhU9FNesSdCsn6YQqu9DmXRMsYdZ2T_](https://www.youtube.com/playlist?list=PLmXKhU9FNesSdCsn6YQqu9DmXRMsYdZ2T)
+**Regular expression**
 
-Notes &amp; Previous Year paper
+- Kleen closure
+- Positive closure
+- Transitive closure
+- RE to FSM(NFA/DFA)
+- RE to DFA with follow pos method
+- DFA to RE
+- Regular set: Pumping lemma
 
-[https://drive.google.com/drive/folders/1PHnQrBuYPUDuv6JOHksnHEuy7FNAFKUt?usp=sharing](https://drive.google.com/drive/folders/1PHnQrBuYPUDuv6JOHksnHEuy7FNAFKUt?usp=sharing)
+**FSM with Output**
+Mealy Machine, Morre Machine, Conversions
 
-Important Links:
+**Context-Free Grammar**
 
-_GFG_
+- RE to CFG
+- LMD RMD parse tree
+- Ambiguous grammar
+- Simplification of grammar
+- Normalisation of grammar (CNG, GNF)
 
-[_https://www.geeksforgeeks.org/lmn-toc/_](https://www.geeksforgeeks.org/lmn-toc/)
+RBR: <https://www.youtube.com/playlist?list=PLEbnTDJUr_IdM___FmDFBJBz0zCsOFxfK>  
+Knowledge Gate: <https://www.youtube.com/playlist?list=PLmXKhU9FNesSdCsn6YQqu9DmXRMsYdZ2T>
 
-[**ADA:**](https://drive.google.com/drive/folders/1tpxIAAZBWFZQhOkVSGScbrw9xXxTX7Ty?usp=sharing)
+[Notes & Previous Year Papers](https://drive.google.com/drive/folders/1PHnQrBuYPUDuv6JOHksnHEuy7FNAFKUt?usp=sharing)
 
-[Recorded Lectures](https://youtube.com/playlist?list=PLZtXYEBR7y6EBL3FwBErUNuDCGr2p6exe)
+_Important Links_
 
-Abdul Bari:
+- <https://www.geeksforgeeks.org/lmn-toc/>
 
-[https://www.youtube.com/playlist?list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs\_O](https://www.youtube.com/playlist?list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O)
 
-For semester exam (Theory-based)
+## DBMS
 
-For competitive Prog.
+[[Recorded Lectures](https://www.youtube.com/watch?v=YR6FJcbnwQY&list=PLZtXYEBR7y6GnlMG1zwWvj-oQTJ22kGb8)] | [[Drive](https://drive.google.com/drive/folders/1DvHOZk6w5G2NAENf0xSOBmCKGlCNu2nj?usp=sharing)]
 
-Will be guided soon…….
+- Relational model and basics of DBMS
+- Relational algebra
+- Tuple calculus
+- Domain Calculus
+- ER-Model
+- SQL
+- Normalization
+- Transactions
 
-[**SE:**](https://drive.google.com/drive/folders/16yzQprtckRO3YHGX_1kJ_NmdRxwFKtNV?usp=sharing)
+NPTEL: <https://www.youtube.com/playlist?list=PLIwC9bZ0rmjSkm1VRJROX4vP2YMIf4Ebh>  
+Gate Smasher: <https://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y>  
+RBR: <https://drive.google.com/drive/folders/1eaCaGHe8tva2PJjblzkJMjodZ0DcRHir>  
+Knowledge Gate: <https://www.youtube.com/playlist?list=PLmXKhU9FNesR1rSES7oLdJaNFgmuj0SYV>
 
-[Recorded Lectures](https://www.youtube.com/playlist?list=PLZtXYEBR7y6FQgtDGlhBuCs64w6enWOAk)
+[Notes & Assignment](https://drive.google.com/drive/folders/14_CR7XpqUHWXt7-6WEC-MENBs9KOKp2z?usp=sharing)
 
-From Notes &amp; book
 
-No need for lectures
+## ADA
 
-Notes &amp; Previous year papers
+[[Lectures](https://youtube.com/playlist?list=PLZtXYEBR7y6EBL3FwBErUNuDCGr2p6exe)] | [[Drive](https://drive.google.com/drive/folders/1tpxIAAZBWFZQhOkVSGScbrw9xXxTX7Ty?usp=sharing)]
 
-[https://drive.google.com/drive/folders/1pTlJLLSHKHtr5q6qISgVTPjJ1X9OV4JA?usp=sharing](https://drive.google.com/drive/folders/1pTlJLLSHKHtr5q6qISgVTPjJ1X9OV4JA?usp=sharing)
+**Basics**
+- Fundamentals of algorithm
+- Asymptotic notation and time & space complexity
+- Recursive algorithms
+- Recurrence relation
 
-**LAB Recorded Lectures:**
+**Algorithm Design Techniques**
 
+- Divide and conquer: Quick Sort, Merge sort
+- Greedy: Knapsack, Job Sequencing w/ Deadlines, Optimal Merge Pattern, Huffman Coding, Prim&rsquo;s Kruskal&rsquo;s
+- DP: Multi stage Graph, all pair shortest path, 0/1 Knapsack, Travelling Salesman
+- Graph Traversals
+- Backtracking: N-queens problem
+- Branch and bound: 0/1 Knapsack, Job Schdulling, Travelling Salesman
+- ~~Introduction to lower-bound theory, Search Trees: BST, AVL, B and B+ trees~~
+- ~~Introduction to NP-Complete and NP Hard problems~~
+
+Abdul Bari: <https://www.youtube.com/playlist?list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O>
+
+
+## SE
+
+[[Recorded Lectures](https://www.youtube.com/playlist?list=PLZtXYEBR7y6FQgtDGlhBuCs64w6enWOAk)] | [[Drive](https://drive.google.com/drive/folders/16yzQprtckRO3YHGX_1kJ_NmdRxwFKtNV?usp=sharing)]
+
+
+- Introduction to software engineering, 
+- Software process & process models (SDLC), 
+- Software metrics and measurements
+- Software project management, 
+- Software project planning, scheduling and tracking, 
+- Cost estimation methods. 
+- DFDs
+- Requirements analysis: Principles, complexity, methods,structured analysis, 
+- SRS Documentation. Design principles: abstraction, refinement, modularity, control hierarchy, structured partitioning, design types and methods. 
+- Software coding: coding style, coding efficiency 
+- Capability maturity model (CMM), PERT 
+- Software quality assurance, 
+- Software maintenance, 
+- Configuration management,
+- System documentation, 
+- Software reusability.
+- Software testing: Software testing techniques, choice and classification of test data, verification & validation methods. 
+
+
+[Notes & Previous Year Papers](https://drive.google.com/drive/folders/1pTlJLLSHKHtr5q6qISgVTPjJ1X9OV4JA?usp=sharing)
+
+
+### **LAB Recorded Lectures:**
 [https://youtube.com/playlist?list=PLZtXYEBR7y6GKO8R9mvXtIxVsEm6EvCEy](https://youtube.com/playlist?list=PLZtXYEBR7y6GKO8R9mvXtIxVsEm6EvCEy)
 
-DBMS LAB:
 
-~~Ruko jara sabr kro, ab thak gya hu me vro……~~
-
-~~Thodi der se batate he……~~
-
-~~Bta do abh~~
-
-_**SQL pad lo (**_[_ **NPTEL ke SQL vale** _](https://www.youtube.com/watch?v=w1XdPholzWY&amp;list=PLIwC9bZ0rmjSkm1VRJROX4vP2YMIf4Ebh&amp;index=6) _**videos Dekh lo)**_
-
-_ **Sirf 6 videos he SQL ke - 1-din me dekh lena sab** _
-
-_ **Lab ki sari Queries ho jayegi** _
-
-JAVA &amp; PHP Lab:
+## **JAVA &amp; PHP Lab:**
 
 PHP LAB:
-
 1. [PHP in one video](https://www.youtube.com/watch?v=1SnPKhCdlsU)
 2. [PHP detailed](https://drive.google.com/drive/folders/1jKcqI0ZnPej4qlL2AbV6TsCUvtLJ5jIE?usp=sharing)
 3. Refer [w3School Article](https://www.w3schools.com/php/)
 4. Traversy Media Channel Videos
 
 JAVA LAB:
+1. JavaTpoint
+2. GFG
 
-1. GFG
 
-SE LAB:
+## TimeTable 
+![TimeTable](https://github.com/ahirwarvivek19/Semester-4/blob/main/TimeTable.png "TimeTable")
 
-Iska kuch nhi kar sakte, _chup chap jitna bola jaye karo_…….
+## **Special Perks:**
 
-ADA LAB:
-
-Most faltu and time-wasting lab……….
-
-Do your own CP…….
-
-# **Special Perks:**
-
-[Coding Blocks all courses](https://mega.nz/folder/Ryw0ACrT#bM6tikNRN9VyipFG8r8Sbg/folder/E3wmmA5I)
+**✨ RBR GATE ✨**
+- RBR GATE part 1 - <https://mega.nz/folder/4xwE1BzB#YCXifHQtayL7-kE1Z8VbPA>
+- RBR GATE part 2 - <https://mega.nz/folder/V85k0BbZ#Rt8v7NRu1D2-COyMYpy-Tg>
+- RBR GATE part 3 - <https://mega.nz/folder/RsxwmRwI#FQoqL6VLlkHW4wWUDNXepA>
+- RBR GATE Part 4 - <https://mega.nz/folder/8gBBEaoS#MoZ9XG-rSlZAtJ-ubNjGjg>
+- RBR GATE Missing Videos - <https://mega.nz/folder/hsQ3BADQ#5nP5kvxJlYATChbxqUxcag>
 
 **Some Good Channels For DSA and CP**
 
-Aditya Verma
-
+- Aditya Verma
 [https://www.youtube.com/channel/UC5WO7o71wvxMxEtLRkPhiQQ](https://www.youtube.com/channel/UC5WO7o71wvxMxEtLRkPhiQQ)
 
-Code NCode
-
+- Code NCode
 [https://www.youtube.com/channel/UC0zvY3yIBQTrSutsV-4yscQ](https://www.youtube.com/channel/UC0zvY3yIBQTrSutsV-4yscQ)
 
-Tushar Roy (for DP)
-
+- Tushar Roy (for DP)
 [https://www.youtube.com/playlist?list=PLrmLmBdmIlpsHaNTPP\_jHHDx\_os9ItYXr](https://www.youtube.com/playlist?list=PLrmLmBdmIlpsHaNTPP_jHHDx_os9ItYXr)
 
-To find Internships Opportunities
-
-[https://www.levels.fyi/](https://www.levels.fyi/)
-
-[https://www.glassdoor.co.in/](https://www.glassdoor.co.in/)
-
-**\*Time-Table:\***
-
-![](RackMultipart20210415-4-hbs9og_html_11f36aa545735b9f.png)
-
-**Practical**
-
-![](RackMultipart20210415-4-hbs9og_html_b8dc3bda429aa09d.png)
-
-End Term Topics: (\*\*\*TO BE UPDATED \*\*\*)
-
-**\*CA:\***
-
-- Memory Hierarchy
-- Memory level organisation and numerical on it
-- Memory mapping and implementation with minimum logic gates
-- Cache and its types of mapping
-
-- CPU
-
--Instruction formulae
-
-- Control Unit: Hardwired Control Unit, Micro programmed control unit
-
-**\*ADA\***
-
-- Fundamentals of the algorithm,
-- Asymptotic notation and time &amp; space complexity,
-- recursive algorithms,
-- recurrence relation.
-- heap, priority queue and heap sort.
-
---Algorithm Design Techniques--
-
-- Divide and conquer: Quick Sort Merge sort, etc.
-
-- Greedy strategy: Knapsack Problem, Job Sequencing with Deadlines, Optimal Merge Pattern, Huffman Coding, Prims and Kruskals Algorithms
-
-- Dynamic programming: Multi-Stage Graph, all pair shortest path, ….
-
-Refer to this: [https://www.youtube.com/playlist?list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs\_O](https://www.youtube.com/playlist?list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O)
-
-**\*TOC\***
-
-Overview of topics:
-
-- Finite State Systems,
-- Regular Expressions,
-- Output machines,
-- Regular sets,
-- Context-Free Grammar (CFG),
-- simplification of CFG,
-- normalization of CFG,
-
-Detailed topics:
-
-- Finite State Machine:
-- NFA
-- DFA
-- NFA with Episilon transition
-- NFA to DFA
-
-- Regular expression: Kleen closure, Positive closure/ Transitive closure
-
--RE to FSM(NFA/DFA)
-
--RE to DFA with follow pos method
-
--DFA to RE
-
--Regular set: Pumping lemma
-
-- Minimization of DFA
-
-- FSM with Output: Mealy Machine, Morre Machine, Conversions
-
-- Context-Free Grammar
-
-- RE to CFG
-
--LMD RMD parse tree
-
--ambiguous grammar
-
--Simplification of grammar
-
--Normalisation of grammar(CNG, GNF)
-
-\ ***DBMS** \*
-
-- Relational model and basics of DBMS
-- Relational algebra
-- Tuple calculus
-- Domain Calculus
-- SQL
-- ER-Model
-
-\ ***SE** \*
-
-- SRS
-- SDLC
-- SDLC model
-- DFD
-- Requirement analysis
-- Cost Estimation
-- , etc…
-
-\ ***PQT** :\*
-
-Refer Class Notes
-
-Old Trash:
-
-MId Sem
-
-~~01/03 - PQT~~
-
-~~02/03 - CA~~
-
-~~03/03 - TOC~~
-
-~~04/03 - DBMS~~
-
-~~05/03 - ADA~~
-
-~~06/03 - SE~~
+- **To find Internships Opportunities**
+1. [https://www.levels.fyi/](https://www.levels.fyi/)
+2. [https://www.glassdoor.co.in/](https://www.glassdoor.co.in/)
